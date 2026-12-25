@@ -1,0 +1,26 @@
+{
+  "name": "expressapi",
+  "version": "1.0.0",
+  "description": "TSAcademy Express API Assignment",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bcorji/ExpressAPI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bcorji/ExpressAPI/issues"
+  },
+  "homepage": "https://github.com/bcorji/ExpressAPI#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
